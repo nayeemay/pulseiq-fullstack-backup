@@ -1,0 +1,101 @@
+event_id,timestamp,event_type,user_id,session_id,device,country,city,value,duration_ms
+evt_001,2025-11-01T08:15:23Z,page_view,user_101,sess_9001,mobile,India,Mumbai,1,2450
+evt_002,2025-11-01T08:16:01Z,click,user_101,sess_9001,mobile,India,Mumbai,1,180
+evt_003,2025-11-01T08:17:44Z,add_to_cart,user_101,sess_9001,mobile,India,Mumbai,29.99,3200
+evt_004,2025-11-01T09:02:11Z,page_view,user_102,sess_9002,desktop,USA,New York,1,5100
+evt_005,2025-11-01T09:05:33Z,search,user_102,sess_9002,desktop,USA,New York,1,890
+evt_006,2025-11-01T09:08:17Z,click,user_102,sess_9002,desktop,USA,New York,1,210
+evt_007,2025-11-01T10:22:45Z,page_view,user_103,sess_9003,tablet,UK,London,1,3800
+evt_008,2025-11-01T10:25:01Z,purchase,user_103,sess_9003,tablet,UK,London,149.50,0
+evt_009,2025-11-01T11:14:29Z,page_view,user_104,sess_9004,mobile,India,Delhi,1,1920
+evt_010,2025-11-01T11:15:55Z,click,user_104,sess_9004,mobile,India,Delhi,1,150
+evt_011,2025-11-01T12:01:08Z,page_view,user_105,sess_9005,desktop,Germany,Berlin,1,6200
+evt_012,2025-11-01T12:03:41Z,add_to_cart,user_105,sess_9005,desktop,Germany,Berlin,79.00,4100
+evt_013,2025-11-01T12:08:19Z,purchase,user_105,sess_9005,desktop,Germany,Berlin,79.00,0
+evt_014,2025-11-01T13:30:00Z,page_view,user_106,sess_9006,mobile,India,Bangalore,1,2100
+evt_015,2025-11-01T13:31:22Z,search,user_106,sess_9006,mobile,India,Bangalore,1,1100
+evt_016,2025-11-01T14:45:17Z,page_view,user_107,sess_9007,desktop,USA,San Francisco,1,4800
+evt_017,2025-11-01T14:48:03Z,click,user_107,sess_9007,desktop,USA,San Francisco,1,95
+evt_018,2025-11-01T15:12:44Z,page_view,user_108,sess_9008,mobile,Canada,Toronto,1,2750
+evt_019,2025-11-01T15:14:01Z,add_to_cart,user_108,sess_9008,mobile,Canada,Toronto,45.50,2900
+evt_020,2025-11-01T16:00:00Z,page_view,user_109,sess_9009,tablet,Australia,Sydney,1,3300
+evt_021,2025-11-01T16:02:15Z,purchase,user_109,sess_9009,tablet,Australia,Sydney,199.99,0
+evt_022,2025-11-01T17:20:33Z,page_view,user_110,sess_9010,mobile,India,Hyderabad,1,1850
+evt_023,2025-11-01T17:21:50Z,click,user_110,sess_9010,mobile,India,Hyderabad,1,200
+evt_024,2025-11-01T18:05:11Z,page_view,user_111,sess_9011,desktop,UK,Manchester,1,5500
+evt_025,2025-11-01T18:10:00Z,search,user_111,sess_9011,desktop,UK,Manchester,1,1400
+evt_026,2025-11-02T08:00:00Z,page_view,user_101,sess_9012,mobile,India,Mumbai,1,2300
+evt_027,2025-11-02T08:01:45Z,click,user_101,sess_9012,mobile,India,Mumbai,1,175
+evt_028,2025-11-02T09:15:22Z,page_view,user_112,sess_9013,desktop,USA,Chicago,1,4900
+evt_029,2025-11-02T09:18:01Z,add_to_cart,user_112,sess_9013,desktop,USA,Chicago,59.99,3600
+evt_030,2025-11-02T09:22:40Z,purchase,user_112,sess_9013,desktop,USA,Chicago,59.99,0
+evt_031,2025-11-02T10:30:15Z,page_view,user_113,sess_9014,mobile,India,Pune,1,2050
+evt_032,2025-11-02T10:32:00Z,search,user_113,sess_9014,mobile,India,Pune,1,980
+evt_033,2025-11-02T11:45:00Z,page_view,user_114,sess_9015,tablet,France,Paris,1,4100
+evt_034,2025-11-02T11:48:22Z,click,user_114,sess_9015,tablet,France,Paris,1,220
+evt_035,2025-11-02T12:10:00Z,page_view,user_115,sess_9016,desktop,Japan,Tokyo,1,5800
+evt_036,2025-11-02T12:15:30Z,purchase,user_115,sess_9016,desktop,Japan,Tokyo,299.00,0
+evt_037,2025-11-02T13:00:00Z,page_view,user_116,sess_9017,mobile,Brazil,Sao Paulo,1,2600
+evt_038,2025-11-02T13:02:11Z,add_to_cart,user_116,sess_9017,mobile,Brazil,Sao Paulo,34.50,3100
+evt_039,2025-11-02T14:20:00Z,page_view,user_117,sess_9018,desktop,USA,Austin,1,4700
+evt_040,2025-11-02T14:25:00Z,click,user_117,sess_9018,desktop,USA,Austin,1,130
+evt_041,2025-11-02T15:10:00Z,page_view,user_118,sess_9019,mobile,India,Chennai,1,1950
+evt_042,2025-11-02T15:12:30Z,search,user_118,sess_9019,mobile,India,Chennai,1,1200
+evt_043,2025-11-02T16:00:00Z,page_view,user_119,sess_9020,tablet,Spain,Madrid,1,3500
+evt_044,2025-11-02T16:05:00Z,purchase,user_119,sess_9020,tablet,Spain,Madrid,89.99,0
+evt_045,2025-11-02T17:30:00Z,page_view,user_120,sess_9021,desktop,Germany,Munich,1,6100
+evt_046,2025-11-02T17:35:00Z,add_to_cart,user_120,sess_9021,desktop,Germany,Munich,120.00,4500
+evt_047,2025-11-02T17:40:00Z,purchase,user_120,sess_9021,desktop,Germany,Munich,120.00,0
+evt_048,2025-11-03T08:00:00Z,page_view,user_101,sess_9022,mobile,India,Mumbai,1,2200
+evt_049,2025-11-03T08:05:00Z,click,user_101,sess_9022,mobile,India,Mumbai,1,160
+evt_050,2025-11-03T09:00:00Z,page_view,user_121,sess_9023,desktop,USA,Seattle,1,5300
+evt_051,2025-11-03T09:10:00Z,search,user_121,sess_9023,desktop,USA,Seattle,1,1500
+evt_052,2025-11-03T10:00:00Z,page_view,user_122,sess_9024,mobile,India,Kolkata,1,1800
+evt_053,2025-11-03T10:05:00Z,add_to_cart,user_122,sess_9024,mobile,India,Kolkata,19.99,2800
+evt_054,2025-11-03T11:00:00Z,page_view,user_123,sess_9025,tablet,Italy,Rome,1,3900
+evt_055,2025-11-03T11:15:00Z,purchase,user_123,sess_9025,tablet,Italy,Rome,75.00,0
+evt_056,2025-11-03T12:00:00Z,page_view,user_124,sess_9026,desktop,UK,London,1,5600
+evt_057,2025-11-03T12:10:00Z,click,user_124,sess_9026,desktop,UK,London,1,110
+evt_058,2025-11-03T13:00:00Z,page_view,user_125,sess_9027,mobile,India,Ahmedabad,1,2100
+evt_059,2025-11-03T13:05:00Z,search,user_125,sess_9027,mobile,India,Ahmedabad,1,1050
+evt_060,2025-11-03T14:00:00Z,page_view,user_126,sess_9028,desktop,Canada,Vancouver,1,4800
+evt_061,2025-11-03T14:20:00Z,add_to_cart,user_126,sess_9028,desktop,Canada,Vancouver,65.00,3700
+evt_062,2025-11-03T14:25:00Z,purchase,user_126,sess_9028,desktop,Canada,Vancouver,65.00,0
+evt_063,2025-11-03T15:00:00Z,page_view,user_127,sess_9029,mobile,Australia,Melbourne,1,2400
+evt_064,2025-11-03T15:10:00Z,click,user_127,sess_9029,mobile,Australia,Melbourne,1,190
+evt_065,2025-11-03T16:00:00Z,page_view,user_128,sess_9030,tablet,Netherlands,Amsterdam,1,4200
+evt_066,2025-11-03T16:15:00Z,purchase,user_128,sess_9030,tablet,Netherlands,Amsterdam,110.50,0
+evt_067,2025-11-03T17:00:00Z,page_view,user_129,sess_9031,desktop,USA,Boston,1,5100
+evt_068,2025-11-03T17:10:00Z,search,user_129,sess_9031,desktop,USA,Boston,1,1300
+evt_069,2025-11-03T18:00:00Z,page_view,user_130,sess_9032,mobile,India,Jaipur,1,1750
+evt_070,2025-11-03T18:05:00Z,add_to_cart,user_130,sess_9032,mobile,India,Jaipur,24.99,3000
+evt_071,2025-11-04T08:00:00Z,page_view,user_101,sess_9033,mobile,India,Mumbai,1,2500
+evt_072,2025-11-04T08:10:00Z,purchase,user_101,sess_9033,mobile,India,Mumbai,49.99,0
+evt_073,2025-11-04T09:00:00Z,page_view,user_131,sess_9034,desktop,Germany,Hamburg,1,5900
+evt_074,2025-11-04T09:20:00Z,click,user_131,sess_9034,desktop,Germany,Hamburg,1,140
+evt_075,2025-11-04T10:00:00Z,page_view,user_132,sess_9035,mobile,India,Lucknow,1,2000
+evt_076,2025-11-04T10:15:00Z,search,user_132,sess_9035,mobile,India,Lucknow,1,1150
+evt_077,2025-11-04T11:00:00Z,page_view,user_133,sess_9036,tablet,Sweden,Stockholm,1,3700
+evt_078,2025-11-04T11:20:00Z,add_to_cart,user_133,sess_9036,tablet,Sweden,Stockholm,88.00,3400
+evt_079,2025-11-04T11:25:00Z,purchase,user_133,sess_9036,tablet,Sweden,Stockholm,88.00,0
+evt_080,2025-11-04T12:00:00Z,page_view,user_134,sess_9037,desktop,USA,Denver,1,4600
+evt_081,2025-11-04T12:15:00Z,click,user_134,sess_9037,desktop,USA,Denver,1,105
+evt_082,2025-11-04T13:00:00Z,page_view,user_135,sess_9038,mobile,India,Surat,1,1900
+evt_083,2025-11-04T13:10:00Z,search,user_135,sess_9038,mobile,India,Surat,1,990
+evt_084,2025-11-04T14:00:00Z,page_view,user_136,sess_9039,desktop,France,Lyon,1,5400
+evt_085,2025-11-04T14:20:00Z,purchase,user_136,sess_9039,desktop,France,Lyon,155.00,0
+evt_086,2025-11-04T15:00:00Z,page_view,user_137,sess_9040,mobile,Brazil,Rio de Janeiro,1,2700
+evt_087,2025-11-04T15:10:00Z,add_to_cart,user_137,sess_9040,mobile,Brazil,Rio de Janeiro,42.00,3200
+evt_088,2025-11-04T16:00:00Z,page_view,user_138,sess_9041,tablet,UK,Birmingham,1,3600
+evt_089,2025-11-04T16:15:00Z,click,user_138,sess_9041,tablet,UK,Birmingham,1,185
+evt_090,2025-11-04T17:00:00Z,page_view,user_139,sess_9042,desktop,Japan,Osaka,1,5700
+evt_091,2025-11-04T17:25:00Z,purchase,user_139,sess_9042,desktop,Japan,Osaka,210.00,0
+evt_092,2025-11-04T18:00:00Z,page_view,user_140,sess_9043,mobile,India,Nagpur,1,1850
+evt_093,2025-11-05T08:00:00Z,page_view,user_101,sess_9044,mobile,India,Mumbai,1,2350
+evt_094,2025-11-05T08:05:00Z,click,user_101,sess_9044,mobile,India,Mumbai,1,170
+evt_095,2025-11-05T09:00:00Z,page_view,user_141,sess_9045,desktop,USA,Miami,1,5000
+evt_096,2025-11-05T09:15:00Z,add_to_cart,user_141,sess_9045,desktop,USA,Miami,99.00,4000
+evt_097,2025-11-05T09:20:00Z,purchase,user_141,sess_9045,desktop,USA,Miami,99.00,0
+evt_098,2025-11-05T10:00:00Z,page_view,user_142,sess_9046,mobile,India,Indore,1,2050
+evt_099,2025-11-05T10:10:00Z,search,user_142,sess_9046,mobile,India,Indore,1,1080
+evt_100,2025-11-05T11:00:00Z,page_view,user_143,sess_9047,tablet,Canada,Montreal,1,4000
